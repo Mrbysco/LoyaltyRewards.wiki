@@ -14,6 +14,7 @@ Note: When not specified it will automatically set it to non-repeatable<br />
 An example would be the following: <br />
 `var rewardData = new RewardInfo("5secondapple", 5, true);` <br />
 Which would create a RewardInfo Object with ID "5secondapple" that triggers every 5 seconds<br />
+<br />
 **Note:** Without a RewardAction the reward will do absolutely nothing<br />
 
 # RewardAction
@@ -29,6 +30,7 @@ To construct an RewardAction Object you can construct it in the following ways: 
 ```var action2 = new RewardAction().createItemRewards([<item:minecraft:apple> * 5, <item:minecraft:bread> * 5]);```<br /> 
 ```var action3 = new RewardAction().createCommandAction("/seed");```<br /> 
 ```var action4 = new RewardAction().createCommandActions(["/seed", "/forge tps"] as string[]);```<br /> 
+<br />
 **Note:** For multiple different rewards you need multiple RewardAction Object's <br />
 <br />
 After creating the wanted rewards you can add them to the RewardInfo Object using the following <br />
