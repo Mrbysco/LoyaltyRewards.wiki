@@ -1,2 +1,3 @@
 * [[Home|Home]]
-* [[CraftTweaker Configuration|CraftTweaker]]
+* [[CraftTweaker 1.12|CraftTweaker]]
+* [[CraftTweaker 1.15|CraftTweaker.1.15]]
