@@ -43,3 +43,6 @@ To register the RewardInfo object you can should import the ``Rewards`` package 
 <br />
 An example would be: <br />
 ``Rewards.addReward(rewardData);`` (Which would register the above example variable) <br />
+
+## Example file
+An example script file can be found [Here](https://pastebin.com/YW66j60B)
