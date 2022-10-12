@@ -1,10 +1,10 @@
 ##  Importing the package
-To start adding/removing Spoiling you should import: <br />
+To start adding/removing Rewards you should import: <br />
 ```import mods.loyaltyrewards.RewardManager;```
 And create a variable of the IRecipeManager: <br />
 ```var rewardManager = <recipetype:loyaltyrewards:reward_recipe>;```
 
-## Adding Spoiling
+## Adding Rewards
 The syntax for adding a reward that gives an item and executes a command would is the following: <br />
 ``rewardManager.addReward(String name, int time, boolean repeatable, IItemStack[] stacks, String[] commands`` <br />
 An example would be: <br />
