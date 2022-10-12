@@ -1,5 +1,5 @@
 # Datapack
-In Loyalty Rewards versions for 1.19 and above you are able to specify items/commands through datapack jsons.
+In Loyalty Rewards versions for 1.19 and above you are able to specify items/commands through recipe jsons using datapacks.
 
 ## Json info
 The json will accept the following data: <br/>
